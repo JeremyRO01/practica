@@ -1,0 +1,10 @@
+runtime: python313
+
+handlers:
+- url: /
+  static_files: index.html
+  upload: index.html
+
+- url: /(.+\.(html|css|js|svg|png|jpg))$
+  static_files: \1
+  upload: .+\.(html|css|js|svg|png|jpg)$
